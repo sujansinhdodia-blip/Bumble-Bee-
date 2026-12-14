@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-electron/
+release/
+native/BumbleBee.UIA/bin/
+python/voice_engine/.venv/
+python/voice_engine/__pycache__/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+secrets/
+voiceprints/
+temp_captures/
+

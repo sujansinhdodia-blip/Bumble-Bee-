@@ -1,0 +1,35 @@
+appId: com.bumblebee.assistant
+productName: Bumble Bee
+copyright: Copyright © 2026 Bumble Bee AI
+directories:
+  output: release
+  buildResources: assets
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+extraResources:
+  - from: native/BumbleBee.UIA/bin/BumbleBee.UIA.exe
+    to: native/BumbleBee.UIA.exe
+  - from: python/voice_engine
+    to: python/voice_engine
+    filter:
+      - "**/*.py"
+      - "requirements.txt"
+      - "README.md"
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: assets/icon.ico
+  artifactName: Bumble-Bee-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Bumble Bee
+  runAfterFinish: true
+
